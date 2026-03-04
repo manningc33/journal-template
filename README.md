@@ -1,14 +1,26 @@
 # journal-template
 
-this is a very simple daily journaling template that allows for easy management for your digital journal. this repository can be forked to create your own digital journal entry. all journal entries are stored in markdown format and can be edited in any plain text format. 
+this is a very simple daily journaling template that allows for easy management for your digital journal. this repository can be forked to create your own digital journal entry. all journal entries are stored in markdown format and can be edited in any plain text format. this journal template is only compatible for unix based systems (sorry windows).
 
 this repository includes two scripts: 
 - `today.sh`: for creating new journal entries for the current day if it doesn't exist already, and then opening the journal up in your editor of choice.
 - `jcommit.sh`: for having a consistent commit message for each journal entry commit made to the repo format is in `YYYY-MM-DD [commit message]` with the commit message being optional. this sort of formatting allows for commits to sort in the correct order. use `jcommit.sh` instead of `git commit -m`
 
-## creating entry
+## creating and editing entry
 
 use `./today.sh` to create a new entry. it will create the new entry in the correct location and create the entry if it doesn't exist already.
+
+### choosing an editor
+
+in `today.sh` you can choose which editor to open your daily journal entry in by setting the `editor` variable. i personally use neovim but provided are: 
+
+- neovim
+- vim 
+- vscode 
+- nano
+- obsidain
+
+ultimately, any plain text editor can be used as all entries are stored in markdown format. you can also add your own editor to use as long as that editor is in your `$PATH`. 
 
 ### folder structure
 

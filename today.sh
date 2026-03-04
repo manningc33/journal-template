@@ -6,7 +6,6 @@ editor="nvim +3"  # neovim
 # editor="vim +3"   # vim
 # editor="code"     # vscode
 # editor="nano"     # nano
-# editor="nano"     # nano
 # editor="obsidian" # obsidian
 
 root_dir="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
